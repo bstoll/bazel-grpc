@@ -1,0 +1,137 @@
+2026/11/21 05:56:49 Downloading https://releases.bazel.build/9.3.3/release/bazel-9.3.3-linux-x86_64...
+Extracting Bazel installation...
+Starting local Bazel server (9.3.3) and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: proto
+Loading: 0 packages loaded
+    currently loading: proto
+Analyzing: 6 targets (5 packages loaded)
+Analyzing: 6 targets (5 packages loaded, 6 targets configured)
+Analyzing: 6 targets (5 packages loaded, 6 targets configured)
+
+Analyzing: 6 targets (24 packages loaded, 9 targets configured)
+
+Analyzing: 6 targets (37 packages loaded, 10 targets configured)
+
+Analyzing: 6 targets (81 packages loaded, 2360 targets configured)
+
+Analyzing: 6 targets (115 packages loaded, 4088 targets configured)
+
+Analyzing: 6 targets (165 packages loaded, 5430 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (182 packages loaded, 7866 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (186 packages loaded, 9706 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (195 packages loaded, 12526 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (206 packages loaded, 14460 targets configured, 13 aspect applications)
+[3 / 3] no actions running
+Analyzing: 6 targets (209 packages loaded, 14681 targets configured, 87 aspect applications)
+[181 / 580] Compiling absl/base/log_severity.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (209 packages loaded, 14709 targets configured, 87 aspect applications)
+[186 / 580] Compiling absl/base/internal/thread_identity.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (210 packages loaded, 14709 targets configured, 87 aspect applications)
+[189 / 580] Compiling absl/base/internal/spinlock.cc [for tool]; 1s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 17910 targets configured, 87 aspect applications)
+[190 / 580] Compiling absl/base/casts.cc [for tool]; 1s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[196 / 580] Compiling absl/strings/internal/ostringstream.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[202 / 580] Compiling absl/strings/str_replace.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[205 / 580] Compiling absl/strings/numbers.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[209 / 580] Compiling absl/strings/numbers.cc [for tool]; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[211 / 580] Compiling absl/strings/internal/charconv_bigint.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[214 / 580] Compiling absl/strings/escaping.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[217 / 580] Compiling absl/strings/internal/str_format/parser.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[218 / 580] Compiling absl/strings/internal/str_format/float_conversion.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[221 / 580] Compiling absl/strings/internal/str_format/float_conversion.cc [for tool]; 3s processwrapper-sandbox ... (3 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[224 / 580] Compiling absl/crc/internal/crc.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[227 / 580] Compiling absl/crc/internal/crc_non_temporal_memcpy.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[231 / 580] Compiling absl/crc/internal/crc_cord_state.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[238 / 580] Compiling absl/time/internal/cctz/src/time_zone_lookup.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[241 / 580] Compiling absl/time/internal/cctz/src/time_zone_info.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[244 / 580] Compiling absl/time/internal/cctz/src/time_zone_info.cc [for tool]; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[247 / 580] Compiling absl/time/time.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[251 / 580] Compiling absl/time/duration.cc [for tool]; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[253 / 580] Compiling absl/time/duration.cc [for tool]; 3s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[256 / 580] Compiling absl/time/civil_time.cc [for tool]; 3s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[262 / 580] Compiling absl/debugging/internal/examine_stack.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[266 / 580] Compiling absl/debugging/internal/demangle.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[271 / 580] Compiling absl/debugging/internal/demangle.cc [for tool]; 3s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[273 / 580] Compiling absl/debugging/internal/demangle.cc [for tool]; 4s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[278 / 580] Compiling absl/synchronization/internal/kernel_timeout.cc [for tool]; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[281 / 580] Compiling absl/synchronization/internal/graphcycles.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[282 / 580] Compiling absl/synchronization/internal/graphcycles.cc [for tool]; 3s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[285 / 580] Compiling absl/synchronization/mutex.cc [for tool]; 3s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[287 / 580] Compiling absl/synchronization/internal/sem_waiter.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[292 / 580] Compiling absl/synchronization/blocking_counter.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[297 / 580] Compiling absl/strings/internal/cordz_handle.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[304 / 580] Compiling absl/strings/internal/cord_rep_crc.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[307 / 580] Compiling absl/strings/internal/cord_rep_btree_reader.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[308 / 580] Compiling absl/strings/internal/cord_rep_btree_navigator.cc [for tool]; 1s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[309 / 580] Compiling absl/strings/internal/cord_rep_btree.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (212 packages loaded, 20516 targets configured, 87 aspect applications)
+[313 / 580] Compiling absl/strings/internal/cord_rep_btree.cc [for tool]; 3s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (215 packages loaded, 20534 targets configured, 87 aspect applications)
+[319 / 580] Compiling absl/strings/cord.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (333 packages loaded, 20981 targets configured, 87 aspect applications)
+[319 / 580] Compiling absl/strings/cord.cc [for tool]; 3s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (341 packages loaded, 21059 targets configured, 87 aspect applications)
+[319 / 580] Compiling absl/strings/cord.cc [for tool]; 4s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (348 packages loaded, 21376 targets configured, 87 aspect applications)
+[323 / 580] Compiling absl/strings/cord.cc [for tool]; 5s processwrapper-sandbox ... (4 actions, 3 running)
+INFO: Analyzed 6 targets (348 packages loaded, 21383 targets configured, 87 aspect applications).
+[327 / 580] Compiling absl/status/statusor.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+[337 / 580] Compiling absl/log/log_entry.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+[346 / 580] Compiling absl/log/internal/log_message.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[377 / 580] Compiling absl/container/internal/raw_hash_set.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+ERROR: /home/runner/.cache/bazel/_bazel_runner/82a12f48d5bee554b64db1a956eec403/external/abseil-cpp+/absl/container/BUILD.bazel:742:11: Compiling absl/container/internal/raw_hash_set.cc [for tool] failed: (Exit 1): gcc failed: error executing CppCompile command (from cc_library rule target @@abseil-cpp+//absl/container:raw_hash_set) /usr/bin/gcc -U_FORTIFY_SOURCE -fstack-protector -Wall -Wunused-but-set-parameter -Wno-free-nonheap-object -fno-omit-frame-pointer -g0 -O2 '-D_FORTIFY_SOURCE=1' -DNDEBUG -ffunction-sections ... (remaining 37 arguments skipped)
+
+Use --sandbox_debug to see verbose messages from the sandbox and retain the sandbox build root for debugging
+In file included from external/abseil-cpp+/absl/container/internal/raw_hash_set.h:229,
+                 from external/abseil-cpp+/absl/container/internal/raw_hash_set.cc:15:
+/usr/lib/gcc/x86_64-linux-gnu/15/include/bmi2intrin.h:25:3: error: #error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+   25 | # error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+      |   ^~~~~
+Use --verbose_failures to see the command lines of failed build steps.
+INFO: Elapsed time: 74.678s, Critical Path: 6.33s
+INFO: 387 processes: 203 internal, 184 processwrapper-sandbox.
+ERROR: Build did NOT complete successfully

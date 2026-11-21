@@ -37,6 +37,7 @@
 | 7.7.2 | 1.85.1 | 36.2 | 0.65.0 | 0.2.27 | [❌ Failed](logs/bazel-7.7.2-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.27.log) | 2026-10-31 |
 | 7.7.2 | 1.85.1 | 36.2 | 0.65.0 | 0.2.28 | [❌ Failed](logs/bazel-7.7.2-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-07 |
 | 7.7.3 | 1.85.1 | 36.2 | 0.65.0 | 0.2.28 | [❌ Failed](logs/bazel-7.7.3-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-20 |
+| 7.7.3 | 1.85.4 | 36.2 | 0.65.0 | 0.2.28 | [❌ Failed](logs/bazel-7.7.3-grpc-1.85.4-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-21 |
 | 8.6.0 | 1.76.0.bcr.1 | 33.1 | 0.59.0 | 0.2.17 | [✅ OK](logs/bazel-8.6.0-grpc-1.76.0.bcr.1-proto-33.1-rulesgo-0.59.0-rulescc-0.2.17.log) | 2026-04-02 |
 | 8.6.0 | 1.80.0 | 34.1 | 0.60.0 | 0.2.18 | [❌ Failed](logs/bazel-8.6.0-grpc-1.80.0-proto-34.1-rulesgo-0.60.0-rulescc-0.2.18.log) | 2026-04-22 |
 | 8.6.0 | 1.80.0 | 34.1 | 0.60.0 | 0.2.17 | [❌ Failed](logs/bazel-8.6.0-grpc-1.80.0-proto-34.1-rulesgo-0.60.0-rulescc-0.2.17.log) | 2026-04-02 |
@@ -74,6 +75,7 @@
 | 8.8.2 | 1.85.1 | 36.2 | 0.65.0 | 0.2.27 | [✅ OK](logs/bazel-8.8.2-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.27.log) | 2026-10-31 |
 | 8.8.2 | 1.85.1 | 36.2 | 0.65.0 | 0.2.28 | [✅ OK](logs/bazel-8.8.2-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-07 |
 | 8.9.0 | 1.85.1 | 36.2 | 0.65.0 | 0.2.28 | [❌ Failed](logs/bazel-8.9.0-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-20 |
+| 8.9.0 | 1.85.4 | 36.2 | 0.65.0 | 0.2.28 | [❌ Failed](logs/bazel-8.9.0-grpc-1.85.4-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-21 |
 | 9.0.1 | 1.76.0.bcr.1 | 33.1 | 0.59.0 | 0.2.17 | [✅ OK](logs/bazel-9.0.1-grpc-1.76.0.bcr.1-proto-33.1-rulesgo-0.59.0-rulescc-0.2.17.log) | 2026-04-02 |
 | 9.0.1 | 1.80.0 | 34.1 | 0.60.0 | 0.2.17 | [❌ Failed](logs/bazel-9.0.1-grpc-1.80.0-proto-34.1-rulesgo-0.60.0-rulescc-0.2.17.log) | 2026-04-02 |
 | 9.0.2 | 1.80.0 | 34.1 | 0.60.0 | 0.2.17 | [❌ Failed](logs/bazel-9.0.2-grpc-1.80.0-proto-34.1-rulesgo-0.60.0-rulescc-0.2.17.log) | 2026-04-10 |
@@ -115,3 +117,4 @@
 | 9.3.2 | 1.85.1 | 36.2 | 0.65.0 | 0.2.27 | [✅ OK](logs/bazel-9.3.2-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.27.log) | 2026-11-06 |
 | 9.3.2 | 1.85.1 | 36.2 | 0.65.0 | 0.2.28 | [✅ OK](logs/bazel-9.3.2-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-07 |
 | 9.3.3 | 1.85.1 | 36.2 | 0.65.0 | 0.2.28 | [❌ Failed](logs/bazel-9.3.3-grpc-1.85.1-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-20 |
+| 9.3.3 | 1.85.4 | 36.2 | 0.65.0 | 0.2.28 | [❌ Failed](logs/bazel-9.3.3-grpc-1.85.4-proto-36.2-rulesgo-0.65.0-rulescc-0.2.28.log) | 2026-11-21 |
