@@ -1,0 +1,81 @@
+2026/12/01 14:42:18 Downloading https://releases.bazel.build/8.9.0/release/bazel-8.9.0-linux-x86_64...
+Extracting Bazel installation...
+Starting local Bazel server (8.9.0) and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: proto
+Loading: 0 packages loaded
+    currently loading: proto
+Loading: 0 packages loaded
+    currently loading: proto
+Analyzing: 6 targets (1 packages loaded, 0 targets configured)
+Analyzing: 6 targets (1 packages loaded, 0 targets configured)
+
+Analyzing: 6 targets (32 packages loaded, 29 targets configured)
+
+Analyzing: 6 targets (76 packages loaded, 35 targets configured)
+
+Analyzing: 6 targets (83 packages loaded, 48 targets configured)
+
+Analyzing: 6 targets (83 packages loaded, 48 targets configured)
+
+Analyzing: 6 targets (105 packages loaded, 4970 targets configured)
+
+Analyzing: 6 targets (117 packages loaded, 8326 targets configured)
+
+Analyzing: 6 targets (142 packages loaded, 8340 targets configured)
+
+Analyzing: 6 targets (169 packages loaded, 8726 targets configured)
+
+Analyzing: 6 targets (185 packages loaded, 10672 targets configured)
+
+Analyzing: 6 targets (195 packages loaded, 13779 targets configured)
+
+Analyzing: 6 targets (200 packages loaded, 14277 targets configured)
+[62 / 422] Compiling absl/base/log_severity.cc [for tool]; 0s processwrapper-sandbox ... (3 actions running)
+Analyzing: 6 targets (203 packages loaded, 14451 targets configured)
+[65 / 422] Compiling absl/base/log_severity.cc [for tool]; 1s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (203 packages loaded, 14451 targets configured)
+[119 / 422] Compiling absl/debugging/internal/address_is_readable.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (204 packages loaded, 14451 targets configured)
+[307 / 1,246] Compiling absl/debugging/internal/elf_mem_image.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 2 running)
+Analyzing: 6 targets (206 packages loaded, 20256 targets configured)
+[620 / 2,215] Compiling absl/status/internal/status_internal.cc; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (206 packages loaded, 20258 targets configured)
+[637 / 2,215] Compiling absl/status/internal/status_internal.cc; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20258 targets configured)
+[642 / 2,215] Compiling absl/status/internal/status_internal.cc; 3s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20258 targets configured)
+[645 / 2,215] Compiling absl/time/internal/cctz/src/time_zone_format.cc [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (206 packages loaded, 20258 targets configured)
+[648 / 2,215] Compiling src/google/protobuf/json/internal/zero_copy_buffered_stream.cc; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20258 targets configured)
+[651 / 2,215] Compiling absl/synchronization/internal/graphcycles.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20258 targets configured)
+[653 / 2,215] Compiling absl/time/internal/cctz/src/time_zone_impl.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20258 targets configured)
+[656 / 2,215] Compiling src/google/protobuf/json/internal/message_path.cc; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (206 packages loaded, 20258 targets configured)
+[660 / 2,215] Compiling src/google/protobuf/json/internal/message_path.cc; 4s processwrapper-sandbox ... (4 actions, 3 running)
+ERROR: /home/runner/.cache/bazel/_bazel_runner/e899b6ac92deb58da19b08c778a7f3a9/external/protobuf+/src/google/protobuf/json/BUILD:68:11: Compiling src/google/protobuf/json/internal/message_path.cc failed: (Exit 1): gcc failed: error executing CppCompile command (from target @@protobuf+//src/google/protobuf/json:message_path) /usr/bin/gcc -U_FORTIFY_SOURCE -fstack-protector -Wall -Wunused-but-set-parameter -Wno-free-nonheap-object -fno-omit-frame-pointer '-std=c++17' -MD -MF ... (remaining 61 arguments skipped)
+
+Use --sandbox_debug to see verbose messages from the sandbox and retain the sandbox build root for debugging
+In file included from external/abseil-cpp+/absl/container/internal/raw_hash_set.h:229,
+                 from external/abseil-cpp+/absl/container/internal/raw_hash_map.h:27,
+                 from external/abseil-cpp+/absl/container/flat_hash_map.h:45,
+                 from bazel-out/k8-fastbuild/bin/external/protobuf+/src/google/protobuf/_virtual_includes/protobuf/google/protobuf/descriptor.h:50,
+                 from bazel-out/k8-fastbuild/bin/external/protobuf+/src/google/protobuf/json/_virtual_includes/message_path/google/protobuf/json/internal/message_path.h:16,
+                 from external/protobuf+/src/google/protobuf/json/internal/message_path.cc:8:
+/usr/lib/gcc/x86_64-linux-gnu/15/include/bmi2intrin.h:25:3: error: #error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+   25 | # error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+      |   ^~~~~
+Use --verbose_failures to see the command lines of failed build steps.
+INFO: Elapsed time: 57.649s, Critical Path: 4.81s
+INFO: 666 processes: 612 internal, 54 processwrapper-sandbox.
+ERROR: Build did NOT complete successfully
+FAILED: 
