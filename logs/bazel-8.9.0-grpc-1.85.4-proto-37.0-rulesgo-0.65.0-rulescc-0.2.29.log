@@ -1,0 +1,159 @@
+2026/12/10 13:22:26 Downloading https://releases.bazel.build/8.9.0/release/bazel-8.9.0-linux-x86_64...
+Extracting Bazel installation...
+Starting local Bazel server (8.9.0) and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: proto
+Analyzing: 6 targets (1 packages loaded, 0 targets configured)
+Analyzing: 6 targets (1 packages loaded, 0 targets configured)
+
+Analyzing: 6 targets (32 packages loaded, 19 targets configured)
+
+Analyzing: 6 targets (74 packages loaded, 19 targets configured)
+
+Analyzing: 6 targets (80 packages loaded, 42 targets configured)
+
+Analyzing: 6 targets (81 packages loaded, 42 targets configured)
+
+Analyzing: 6 targets (81 packages loaded, 42 targets configured)
+
+Analyzing: 6 targets (104 packages loaded, 7215 targets configured)
+
+Analyzing: 6 targets (137 packages loaded, 7388 targets configured)
+
+Analyzing: 6 targets (164 packages loaded, 8781 targets configured)
+
+Analyzing: 6 targets (181 packages loaded, 12190 targets configured)
+
+Analyzing: 6 targets (200 packages loaded, 14019 targets configured)
+
+Analyzing: 6 targets (204 packages loaded, 14367 targets configured)
+[62 / 1,009] Compiling absl/time/internal/cctz/src/civil_time_detail.cc [for tool]; 0s processwrapper-sandbox ... (3 actions running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[80 / 1,009] Compiling absl/time/internal/cctz/src/civil_time_detail.cc [for tool]; 1s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[84 / 1,009] Linking external/protobuf+/upb/port/libport.a [for tool]; 1s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[85 / 1,009] Linking external/protobuf+/upb/port/libport.a [for tool]; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[87 / 1,009] Linking external/protobuf+/upb/port/libport.a [for tool]; 3s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[90 / 1,009] Linking external/protobuf+/upb/port/libport.a [for tool]; 5s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[92 / 1,009] Linking external/protobuf+/upb/port/libport.a [for tool]; 12s processwrapper-sandbox ... (4 actions, 2 running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[115 / 1,009] Compiling upb/hash/common.c [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[129 / 1,009] Compiling absl/base/internal/thread_identity.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (206 packages loaded, 20272 targets configured)
+[140 / 1,009] Compiling upb_generator/common/names.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (207 packages loaded, 20276 targets configured)
+[152 / 1,009] Compiling absl/strings/internal/ostringstream.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (313 packages loaded, 20577 targets configured)
+[221 / 1,009] Compiling absl/strings/substitute.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (337 packages loaded, 21104 targets configured)
+[225 / 1,009] Compiling absl/strings/str_replace.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+INFO: Analyzed 6 targets (342 packages loaded, 21139 targets configured).
+[233 / 1,009] Compiling absl/strings/numbers.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[301 / 2,185] Compiling absl/strings/numbers.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+INFO: From Compiling src/lib/util/ares_iface_ips.c:
+external/c-ares+/src/lib/util/ares_iface_ips.c:140:3: warning: 'ares_iface_ips_add' defined but not used [-Wunused-function]
+  140 |   ares_iface_ips_add(ares_iface_ips_t *ips, ares_iface_ip_flags_t flags,
+      |   ^~~~~~~~~~~~~~~~~~
+[369 / 2,185] Compiling absl/strings/internal/charconv_bigint.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+INFO: From Compiling src/lib/str/ares_str.c:
+external/c-ares+/src/lib/str/ares_str.c: In function 'ares_memmem':
+external/c-ares+/src/lib/str/ares_str.c:249:9: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  249 |     ptr = memchr(big, little[0], big_len);
+      |         ^
+[416 / 2,185] Compiling absl/strings/escaping.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[461 / 2,185] Compiling absl/strings/charconv.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[547 / 2,442] Compiling absl/flags/commandlineflag.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[557 / 2,442] Compiling absl/random/internal/randen_hwaes.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[567 / 2,442] Compiling absl/time/clock.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[576 / 2,442] Compiling absl/time/civil_time.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+[616 / 2,442] Compiling absl/time/clock.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[629 / 2,442] Compiling absl/strings/numbers.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[641 / 2,442] Compiling absl/synchronization/notification.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[655 / 2,442] Compiling absl/debugging/internal/demangle.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[665 / 2,442] Compiling absl/debugging/internal/vdso_support.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[687 / 2,442] Compiling absl/random/internal/seed_material.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[697 / 2,442] Compiling absl/log/internal/vlog_config.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[705 / 2,442] Compiling absl/hash/internal/hash.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[722 / 2,442] Compiling src/core/util/shared_bit_gen.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[1,044 / 2,442] Compiling absl/container/internal/hashtablez_sampler_force_weak_definition.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[1,131 / 2,442] Compiling absl/strings/internal/str_format/float_conversion.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[1,162 / 2,442] Compiling infback.c [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[1,184 / 2,442] Compiling upb/wire/decode.c [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+INFO: From Compiling upb/wire/decode.c [for tool]:
+In function '_upb_Decoder_GetAddUnknownMode',
+    inlined from '_upb_Decoder_DecodeUnknowns.isra' at external/protobuf+/upb/wire/decode.c:1077:10:
+external/protobuf+/upb/wire/decode.c:120:8: warning: 'sv.data' may be used uninitialized [-Wmaybe-uninitialized]
+  120 |     if (data != d->input.buffer_start) {
+      |        ^
+external/protobuf+/upb/wire/decode.c: In function '_upb_Decoder_DecodeUnknowns.isra':
+external/protobuf+/upb/wire/decode.c:1073:18: note: 'sv.data' was declared here
+ 1073 |   upb_StringView sv;
+      |                  ^~
+external/protobuf+/upb/wire/decode.c:1076:6: warning: 'sv.size' may be used uninitialized [-Wmaybe-uninitialized]
+ 1076 |   if (UPB_LIKELY(sv.size > 0)) {
+      |      ^
+external/protobuf+/upb/wire/decode.c:1073:18: note: 'sv.size' was declared here
+ 1073 |   upb_StringView sv;
+      |                  ^~
+[1,280 / 2,442] Compiling absl/flags/marshalling.cc; 0s processwrapper-sandbox ... (4 actions, 3 running)
+[1,292 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 1s processwrapper-sandbox ... (4 actions running)
+[1,297 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 2s processwrapper-sandbox ... (4 actions running)
+[1,308 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 3s processwrapper-sandbox ... (4 actions running)
+[1,314 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 4s processwrapper-sandbox ... (4 actions running)
+[1,322 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 5s processwrapper-sandbox ... (4 actions, 3 running)
+[1,329 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 6s processwrapper-sandbox ... (4 actions, 3 running)
+INFO: From Compiling src/core/util/sync_abseil.cc:
+external/grpc+/src/core/util/sync_abseil.cc: In function 'void gpr_mu_lock(gpr_mu*)':
+external/grpc+/src/core/util/sync_abseil.cc:46:43: warning: 'void absl::lts_20260526::Mutex::Lock()' is deprecated [-Wdeprecated-declarations]
+   46 |   reinterpret_cast<absl::Mutex*>(mu)->Lock();
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+In file included from external/grpc+/src/core/util/sync_abseil.cc:31:
+external/abseil-cpp+/absl/synchronization/mutex.h:195:15: note: declared here
+  195 |   inline void Lock() ABSL_EXCLUSIVE_LOCK_FUNCTION() { lock(); }
+      |               ^~~~
+external/grpc+/src/core/util/sync_abseil.cc: In function 'void gpr_mu_unlock(gpr_mu*)':
+external/grpc+/src/core/util/sync_abseil.cc:50:45: warning: 'void absl::lts_20260526::Mutex::Unlock()' is deprecated [-Wdeprecated-declarations]
+   50 |   reinterpret_cast<absl::Mutex*>(mu)->Unlock();
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+external/abseil-cpp+/absl/synchronization/mutex.h:204:15: note: declared here
+  204 |   inline void Unlock() ABSL_UNLOCK_FUNCTION() { unlock(); }
+      |               ^~~~~~
+external/grpc+/src/core/util/sync_abseil.cc: In function 'int gpr_mu_trylock(gpr_mu*)':
+external/grpc+/src/core/util/sync_abseil.cc:54:53: warning: 'bool absl::lts_20260526::Mutex::TryLock()' is deprecated [-Wdeprecated-declarations]
+   54 |   return reinterpret_cast<absl::Mutex*>(mu)->TryLock();
+      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+external/abseil-cpp+/absl/synchronization/mutex.h:214:22: note: declared here
+  214 |   [[nodiscard]] bool TryLock() ABSL_EXCLUSIVE_TRYLOCK_FUNCTION(true) {
+      |                      ^~~~~~~
+[1,333 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 8s processwrapper-sandbox ... (4 actions, 3 running)
+[1,339 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 9s processwrapper-sandbox ... (4 actions, 3 running)
+[1,345 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 10s processwrapper-sandbox ... (4 actions running)
+[1,347 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 11s processwrapper-sandbox ... (4 actions running)
+[1,351 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 12s processwrapper-sandbox ... (4 actions running)
+[1,356 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 13s processwrapper-sandbox ... (4 actions, 3 running)
+[1,360 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 14s processwrapper-sandbox ... (4 actions, 3 running)
+[1,364 / 2,442] GoToolchainBinaryBuild external/rules_go++go_sdk+go_default_sdk/builder [for tool]; 16s processwrapper-sandbox ... (4 actions, 3 running)
+ERROR: /home/runner/.cache/bazel/_bazel_runner/40ece13f359d54c70927e9844878de99/external/abseil-cpp+/absl/container/BUILD.bazel:742:11: Compiling absl/container/internal/raw_hash_set.cc failed: (Exit 1): gcc failed: error executing CppCompile command (from target @@abseil-cpp+//absl/container:raw_hash_set) /usr/bin/gcc -U_FORTIFY_SOURCE -fstack-protector -Wall -Wunused-but-set-parameter -Wno-free-nonheap-object -fno-omit-frame-pointer '-std=c++17' -MD -MF ... (remaining 32 arguments skipped)
+
+Use --sandbox_debug to see verbose messages from the sandbox and retain the sandbox build root for debugging
+In file included from external/abseil-cpp+/absl/container/internal/raw_hash_set.h:229,
+                 from external/abseil-cpp+/absl/container/internal/raw_hash_set.cc:15:
+/usr/lib/gcc/x86_64-linux-gnu/15/include/bmi2intrin.h:25:3: error: #error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+   25 | # error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+      |   ^~~~~
+[1,372 / 2,442] checking cached actions
+Use --verbose_failures to see the command lines of failed build steps.
+INFO: Elapsed time: 106.929s, Critical Path: 17.40s
+INFO: 1372 processes: 787 internal, 585 processwrapper-sandbox.
+ERROR: Build did NOT complete successfully
