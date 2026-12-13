@@ -1,0 +1,84 @@
+2026/12/13 11:59:19 Downloading https://releases.bazel.build/8.9.0/release/bazel-8.9.0-linux-x86_64...
+Extracting Bazel installation...
+Starting local Bazel server (8.9.0) and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: proto
+Loading: 0 packages loaded
+    currently loading: proto
+Loading: 0 packages loaded
+    currently loading: proto
+Analyzing: 6 targets (1 packages loaded, 0 targets configured)
+Analyzing: 6 targets (1 packages loaded, 0 targets configured)
+
+Analyzing: 6 targets (68 packages loaded, 34 targets configured)
+
+Analyzing: 6 targets (89 packages loaded, 42 targets configured)
+
+Analyzing: 6 targets (91 packages loaded, 42 targets configured)
+
+Analyzing: 6 targets (91 packages loaded, 42 targets configured)
+
+Analyzing: 6 targets (128 packages loaded, 7500 targets configured)
+
+Analyzing: 6 targets (155 packages loaded, 8521 targets configured)
+
+Analyzing: 6 targets (185 packages loaded, 12740 targets configured)
+
+Analyzing: 6 targets (211 packages loaded, 14308 targets configured)
+
+Analyzing: 6 targets (213 packages loaded, 14611 targets configured)
+[33 / 445] Compiling absl/time/internal/cctz/src/civil_time_detail.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (216 packages loaded, 20429 targets configured)
+[36 / 445] Compiling absl/time/internal/cctz/src/civil_time_detail.cc [for tool]; 1s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[42 / 445] Linking external/abseil-cpp+/absl/debugging/libutf8_for_code_point.a [for tool]; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[48 / 445] Linking external/abseil-cpp+/absl/debugging/libutf8_for_code_point.a [for tool]; 3s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[50 / 445] Linking external/abseil-cpp+/absl/debugging/libutf8_for_code_point.a [for tool]; 5s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[53 / 445] Linking external/abseil-cpp+/absl/time/internal/cctz/libcivil_time.a [for tool]; 5s processwrapper-sandbox ... (3 actions, 1 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[160 / 1,160] Compiling absl/base/throw_delegate.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[165 / 1,160] Compiling absl/time/internal/cctz/src/time_zone_format.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[307 / 1,160] Compiling absl/time/internal/cctz/src/time_zone_if.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 2 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[405 / 1,160] Compiling absl/time/internal/cctz/src/time_zone_impl.cc [for tool]; 0s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[415 / 1,160] Compiling absl/time/internal/cctz/src/time_zone_impl.cc [for tool]; 1s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[773 / 2,272] Compiling absl/time/internal/cctz/src/time_zone_info.cc [for tool]; 0s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[774 / 2,272] Compiling absl/time/internal/cctz/src/time_zone_info.cc [for tool]; 2s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[777 / 2,272] Compiling src/google/protobuf/util/message_differencer.cc; 3s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[784 / 2,272] Compiling src/google/protobuf/util/message_differencer.cc; 4s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (217 packages loaded, 20515 targets configured)
+[799 / 2,272] Compiling src/google/protobuf/util/message_differencer.cc; 5s processwrapper-sandbox ... (4 actions, 3 running)
+ERROR: /home/runner/.cache/bazel/_bazel_runner/4da51d9ae054d39f4fc2052d4986eb47/external/protobuf+/src/google/protobuf/util/BUILD.bazel:40:11: Compiling src/google/protobuf/util/message_differencer.cc failed: (Exit 1): gcc failed: error executing CppCompile command (from target @@protobuf+//src/google/protobuf/util:differencer) /usr/bin/gcc -U_FORTIFY_SOURCE -fstack-protector -Wall -Wunused-but-set-parameter -Wno-free-nonheap-object -fno-omit-frame-pointer '-std=c++17' -MD -MF ... (remaining 59 arguments skipped)
+
+Use --sandbox_debug to see verbose messages from the sandbox and retain the sandbox build root for debugging
+In file included from external/abseil-cpp+/absl/container/internal/raw_hash_set.h:229,
+                 from external/abseil-cpp+/absl/container/internal/raw_hash_map.h:27,
+                 from external/abseil-cpp+/absl/container/flat_hash_map.h:45,
+                 from bazel-out/k8-fastbuild/bin/external/protobuf+/src/google/protobuf/util/_virtual_includes/differencer/google/protobuf/util/message_differencer.h:30,
+                 from external/protobuf+/src/google/protobuf/util/message_differencer.cc:12:
+/usr/lib/gcc/x86_64-linux-gnu/15/include/bmi2intrin.h:25:3: error: #error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+   25 | # error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+      |   ^~~~~
+Use --verbose_failures to see the command lines of failed build steps.
+INFO: Elapsed time: 52.463s, Critical Path: 7.92s
+INFO: 803 processes: 714 internal, 89 processwrapper-sandbox.
+ERROR: Build did NOT complete successfully
+FAILED: 
