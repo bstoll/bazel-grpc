@@ -1,0 +1,76 @@
+2026/12/17 04:54:19 Downloading https://releases.bazel.build/9.3.3/release/bazel-9.3.3-linux-x86_64...
+Extracting Bazel installation...
+Starting local Bazel server (9.3.3) and connecting to it...
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Loading: 0 packages loaded
+    currently loading: proto
+Loading: 0 packages loaded
+    currently loading: proto
+Loading: 0 packages loaded
+    currently loading: proto
+Analyzing: 6 targets (5 packages loaded, 6 targets configured)
+Analyzing: 6 targets (5 packages loaded, 6 targets configured)
+
+Analyzing: 6 targets (25 packages loaded, 9 targets configured)
+
+Analyzing: 6 targets (33 packages loaded, 13 targets configured)
+
+Analyzing: 6 targets (83 packages loaded, 13 targets configured)
+
+Analyzing: 6 targets (86 packages loaded, 13 targets configured)
+
+Analyzing: 6 targets (86 packages loaded, 13 targets configured)
+
+Analyzing: 6 targets (102 packages loaded, 2595 targets configured)
+
+Analyzing: 6 targets (130 packages loaded, 4204 targets configured)
+
+Analyzing: 6 targets (159 packages loaded, 4988 targets configured)
+
+Analyzing: 6 targets (174 packages loaded, 5114 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (184 packages loaded, 8829 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (191 packages loaded, 12494 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (209 packages loaded, 13846 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (220 packages loaded, 14370 targets configured)
+[3 / 3] no actions running
+Analyzing: 6 targets (220 packages loaded, 15077 targets configured, 31 aspect applications)
+[134 / 137] [Sched] Compiling proto/greeter.pb.cc
+Analyzing: 6 targets (224 packages loaded, 20506 targets configured, 75 aspect applications)
+[321 / 1,277] Compiling proto/greeter.pb.cc; 0s processwrapper-sandbox ... (4 actions, 2 running)
+Analyzing: 6 targets (224 packages loaded, 20635 targets configured, 87 aspect applications)
+[407 / 1,300] Compiling proto/greeter.pb.cc; 2s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (224 packages loaded, 20635 targets configured, 87 aspect applications)
+[408 / 1,300] Compiling proto/greeter.pb.cc; 3s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (224 packages loaded, 20635 targets configured, 87 aspect applications)
+[409 / 1,300] Compiling proto/greeter.pb.cc; 4s processwrapper-sandbox ... (4 actions, 3 running)
+Analyzing: 6 targets (224 packages loaded, 20635 targets configured, 87 aspect applications)
+[410 / 1,300] Compiling proto/greeter.pb.cc; 5s processwrapper-sandbox ... (4 actions running)
+Analyzing: 6 targets (224 packages loaded, 20635 targets configured, 87 aspect applications)
+[411 / 1,300] Compiling proto/greeter.pb.cc; 6s processwrapper-sandbox ... (4 actions running)
+ERROR: /tmp/bazel_test_611654090/proto/BUILD.bazel:12:14: Compiling proto/greeter.pb.cc failed: (Exit 1): gcc failed: error executing CppCompile command (from aspects [@@protobuf+//bazel/private/oss:cc_proto_library.bzl%cc_proto_aspect] on proto_library rule target //proto:greeter_proto) /usr/bin/gcc -U_FORTIFY_SOURCE -fstack-protector -Wall -Wunused-but-set-parameter -Wno-free-nonheap-object -fno-omit-frame-pointer '-std=c++17' -MD -MF ... (remaining 60 arguments skipped)
+
+Use --sandbox_debug to see verbose messages from the sandbox and retain the sandbox build root for debugging
+In file included from external/abseil-cpp+/absl/container/internal/raw_hash_set.h:229,
+                 from external/abseil-cpp+/absl/container/internal/raw_hash_map.h:27,
+                 from external/abseil-cpp+/absl/container/flat_hash_map.h:45,
+                 from bazel-out/k8-fastbuild/bin/external/protobuf+/src/google/protobuf/_virtual_includes/protobuf/google/protobuf/descriptor.h:50,
+                 from bazel-out/k8-fastbuild/bin/external/protobuf+/src/google/protobuf/_virtual_includes/protobuf/google/protobuf/generated_message_reflection.h:26,
+                 from bazel-out/k8-fastbuild/bin/proto/greeter.pb.h:27,
+                 from bazel-out/k8-fastbuild/bin/proto/greeter.pb.cc:7:
+/usr/lib/gcc/x86_64-linux-gnu/15/include/bmi2intrin.h:25:3: error: #error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+   25 | # error "Never use <bmi2intrin.h> directly; include <x86gprintrin.h> instead."
+      |   ^~~~~
+Use --verbose_failures to see the command lines of failed build steps.
+INFO: Elapsed time: 94.061s, Critical Path: 7.47s
+INFO: 415 processes: 408 internal, 7 processwrapper-sandbox.
+ERROR: Build did NOT complete successfully
+FAILED: 
